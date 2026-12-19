@@ -7,6 +7,7 @@ import About from './components/About'
 import Experience from './components/Experience'
 import Work, { GraduationProject } from './components/Work'
 import Certifications from './components/Certifications'
+import Events from './components/Events'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import { CoverLetterDialog } from './components/Documents'
@@ -30,6 +31,7 @@ export default function App() {
               <About />
               <Experience />
               <Certifications />
+              <Events />
               <Work />
               <Contact />
             </main>

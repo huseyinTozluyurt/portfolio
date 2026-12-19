@@ -73,7 +73,7 @@ export function CoverLetterDialog() {
         <div className="letter__links mono">
           <a href={CV_URL} target="_blank" rel="noreferrer">View CV ↗</a>
           <a href="https://github.com/huseyinTozluyurt" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/h%C3%BCseyin-tozluyurt-8167a6224" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://www.linkedin.com/in/h%C3%BCseyin-tozluyurt-8167a6224/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         </div>
 
         <div className="letter__body">

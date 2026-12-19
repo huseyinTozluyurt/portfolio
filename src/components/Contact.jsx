@@ -3,7 +3,7 @@ import { DocumentLinks } from './Documents.jsx'
 const links = [
   { k: 'Email', v: 'huseyintozluyurt@hotmail.com', href: 'mailto:huseyintozluyurt@hotmail.com', primary: true },
   { k: 'GitHub', v: 'github.com/HuseyinTozluyurt', href: 'https://github.com/HuseyinTozluyurt' },
-  { k: 'LinkedIn', v: 'linkedin.com/in/HuseyinTozluyurt', href: 'https://linkedin.com/in/HuseyinTozluyurt' },
+  { k: 'LinkedIn', v: 'linkedin.com/in/hüseyin-tozluyurt-8167a6224', href: 'https://www.linkedin.com/in/h%C3%BCseyin-tozluyurt-8167a6224' },
 ]
 
 export default function Contact() {

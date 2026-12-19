@@ -1,8 +1,9 @@
 import { useEffect, useRef } from 'react'
 
 // The CV is served as a static file from /public so it keeps its file name
-// and opens in the browser's own PDF viewer.
-export const CV_URL = `${import.meta.env.BASE_URL}Huseyin_Tozluyurt_CV.pdf`
+// and opens in the browser's own PDF viewer. __CV_VERSION__ is a hash of the
+// file set in vite.config.js, so a replaced CV always gets a fresh URL.
+export const CV_URL = `${import.meta.env.BASE_URL}Huseyin_Tozluyurt_CV.pdf?v=${__CV_VERSION__}`
 export const CV_FILE_NAME = 'Huseyin_Tozluyurt_CV.pdf'
 
 const DIALOG_ID = 'cover-letter'

@@ -9,6 +9,7 @@ import Work, { GraduationProject } from './components/Work'
 import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import { CoverLetterDialog } from './components/Documents'
 
 // Import the new assignment document (from the src folder)
 import AssignmentDocument from './AssignmentDocument' 
@@ -33,6 +34,7 @@ export default function App() {
               <Contact />
             </main>
             <Footer />
+            <CoverLetterDialog />
           </>
         } 
       />

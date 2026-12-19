@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { certifications } from './Certifications.jsx'
+import { CV_URL } from './Documents.jsx'
 
 const links = [
   { href: '#graduation', label: 'Graduation Project' },
@@ -110,6 +111,15 @@ export default function Nav() {
               </a>
             ))}
             <div className="nav__actions">
+              <a
+                href={CV_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="nav__cv"
+                onClick={() => setOpen(false)}
+              >
+                CV ↗
+              </a>
               <a
                 href="https://github.com/huseyinTozluyurt"
                 target="_blank"

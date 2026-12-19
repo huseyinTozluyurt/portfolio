@@ -1,3 +1,4 @@
+import { CV_URL, CV_FILE_NAME, CoverLetterButton } from './Documents.jsx'
 import portraitImg from '../assets/images/my_image.jpeg'
 
 export default function Hero() {
@@ -30,6 +31,14 @@ export default function Hero() {
             <a href="#experience" className="btn btn--ghost">View experience</a>
             <a href="#work" className="btn btn--ghost">See projects</a>
             <a href="#contact" className="btn btn--text">Get in touch →</a>
+          </div>
+
+          <div className="hero__docs mono" aria-label="CV and cover letter">
+            <span className="hero__docs-k">CV</span>
+            <a href={CV_URL} target="_blank" rel="noreferrer">View ↗</a>
+            <a href={CV_URL} download={CV_FILE_NAME}>Download PDF ↓</a>
+            <span className="hero__docs-sep" aria-hidden="true">/</span>
+            <CoverLetterButton className="hero__docs-btn">Read cover letter →</CoverLetterButton>
           </div>
         </div>
 

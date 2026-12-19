@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { certifications } from './Certifications.jsx'
 import { CV_URL } from './Documents.jsx'
+import { events } from './Events.jsx'
 
 const links = [
   { href: '#graduation', label: 'Graduation Project' },
   { href: '#about', label: 'About' },
   { href: '#experience', label: 'Experience' },
   ...(certifications.length ? [{ href: '#certifications', label: 'Certifications' }] : []),
+  ...(events.length ? [{ href: '#events', label: 'Events' }] : []),
   { href: '#work', label: 'Projects' },
   { href: '#contact', label: 'Contact' },
 ]

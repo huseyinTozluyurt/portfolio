@@ -305,6 +305,15 @@ img {
   margin-left: 8px;
 }
 
+.nav__cv {
+  border: 1px solid var(--line-strong);
+}
+
+.nav__cv:hover,
+.nav__cv:focus-visible {
+  border-color: var(--accent);
+}
+
 .nav__cta {
   color: var(--accent-ink) !important;
   background: var(--accent) !important;
@@ -381,7 +390,8 @@ img {
   .nav__actions {
     margin: 8px 0 0;
   }
-  .nav__actions .nav__cta {
+  .nav__actions .nav__cta,
+  .nav__actions .nav__cv {
     flex: 1;
     text-align: center;
   }
@@ -511,6 +521,49 @@ img {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
+}
+
+/* CV and cover letter quick links under the hero buttons */
+.hero__docs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  margin-top: 18px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.hero__docs-k {
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  color: var(--text-dim);
+}
+
+.hero__docs-sep {
+  color: var(--line-strong);
+}
+
+.hero__docs a,
+.hero__docs-btn {
+  font: inherit;
+  color: var(--text);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 4px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.hero__docs a:hover,
+.hero__docs a:focus-visible,
+.hero__docs-btn:hover,
+.hero__docs-btn:focus-visible {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
 }
 
 /* Portrait panel: photo with the humanoid robot */
@@ -2281,6 +2334,161 @@ figure.media-frame {
   }
   .contact__link span:nth-child(1) {
     grid-column: 1 / -1;
+  }
+}
+
+/* ============ CV & cover letter ============ */
+button.btn {
+  cursor: pointer;
+}
+
+.docs {
+  margin-top: 32px;
+}
+
+.docs__label {
+  margin: 0 0 12px;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.docs__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+html.has-dialog {
+  overflow: hidden;
+}
+
+.letter {
+  width: min(760px, calc(100vw - 32px));
+  max-height: calc(100dvh - 48px);
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: var(--shadow-hover);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.letter::backdrop {
+  background: rgba(5, 8, 12, 0.72);
+  backdrop-filter: blur(3px);
+}
+
+.letter[open] {
+  animation: letter-in 0.2s ease-out;
+}
+
+@keyframes letter-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.letter__sheet {
+  padding: 32px 40px 40px;
+}
+
+.letter__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.letter__head .eyebrow {
+  margin: 0 0 6px;
+}
+
+.letter__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  letter-spacing: -0.02em;
+}
+
+.letter__close {
+  padding: 8px 12px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.letter__close:hover,
+.letter__close:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.letter__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 14px 0 0;
+  font-size: 0.75rem;
+}
+
+.letter__links a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.letter__links a:hover,
+.letter__links a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.letter__body {
+  margin-top: 28px;
+  font-size: 1rem;
+  line-height: 1.72;
+  color: var(--text-muted);
+}
+
+.letter__body p {
+  margin: 0 0 1.1em;
+}
+
+.letter__body strong {
+  color: var(--text);
+}
+
+.letter__re {
+  color: var(--text);
+}
+
+.letter__sign {
+  margin-top: 1.6em !important;
+}
+
+@media (max-width: 600px) {
+  .letter {
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - 16px);
+  }
+  .letter__sheet {
+    padding: 22px 20px 28px;
+  }
+  .letter__body {
+    font-size: 0.95rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .letter[open] {
+    animation: none;
   }
 }
 

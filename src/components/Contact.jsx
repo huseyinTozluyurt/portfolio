@@ -1,3 +1,5 @@
+import { DocumentLinks } from './Documents.jsx'
+
 const links = [
   { k: 'Email', v: 'huseyintozluyurt@hotmail.com', href: 'mailto:huseyintozluyurt@hotmail.com', primary: true },
   { k: 'GitHub', v: 'github.com/HuseyinTozluyurt', href: 'https://github.com/HuseyinTozluyurt' },
@@ -14,6 +16,7 @@ export default function Contact() {
             Let&apos;s build something that has to work in the <em>real world.</em>
           </h2>
           <p className="contact__location mono">Istanbul / Beşiktaş, Türkiye</p>
+          <DocumentLinks />
         </div>
 
         <div className="contact__links mono">
